@@ -1,0 +1,12 @@
+{
+  "name": "OpenTrust Merchant",
+  "short_name": "OpenTrust",
+  "description": "OpenTrust Social Commerce & Finance Engine — Sierra Leone.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#002147",
+  "theme_color": "#002147",
+  "orientation": "portrait-primary",
+  "icons": []
+}
